@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@theme {
+  --font-fraunces: "Fraunces", serif;
+  --font-dm-sans: "DM Sans", sans-serif;
+
+  --color-green-dark: #1a3d2b;
+  --color-green-mid: #2a5c3f;
+  --color-green-lime: #b8f04a;
+  --color-green-light: #d6f9a0;
+  --color-green-bg: #e8fac8;
+}
+
+@layer base {
+  body {
+    @apply font-dm-sans bg-green-bg text-[#0d1a0f];
+  }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 22s linear infinite;
+}
